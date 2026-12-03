@@ -25,7 +25,7 @@ jobs:
           toolchain: ${{ matrix.rust }}
 
       - name: Set up Python 3.12 for PyO3 workspace check
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
